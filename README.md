@@ -31,6 +31,8 @@ Tianshun Wu
 - Learning rate: (0.0101)  
 
 https://drive.google.com/file/d/1rNDnulgolCn-mXAcYg_xL05gqGpuMg-2/view?usp=sharing (link to project.tm)
+
+https://youtu.be/2BAiyd7KGr8 (video)
 ---
 
 ## Questions
