@@ -6,6 +6,9 @@ This model classifies whether a face is wearing a mask correctly, incorrectly, n
 ## What dataset are you using?
 I used images collected from open-source datasets and curated samples. Each class contains thousands of images to improve accuracy.
 
+## Name
+Tianshun Wu
+
 ## What are the classes in the model?
 1. with_mask  
 2. without_mask  
